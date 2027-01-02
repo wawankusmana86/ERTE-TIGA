@@ -1,1 +1,0 @@
-{ "name": "ERTE'TIGA SQUAD", "short_name": "ERTE'TIGA", "start_url": ".", "display": "standalone", "background_color": "#F5F6FC", "theme_color": "#0B1238", "icons": [{ "src": "ikon.svg", "sizes": "any", "type": "image/svg+xml" }] }
